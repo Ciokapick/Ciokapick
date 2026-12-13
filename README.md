@@ -1,43 +1,35 @@
 # Hi, I'm Denis 👋
 
-Web developer in Romania. I work on enterprise systems for public administration by day, and run [Lumax](https://lumax.agency) — a one-person web studio — the rest of the time.
+Full-stack developer in Romania, working with .NET, Vue and TypeScript. My main subject is legacy modernization: moving business-critical desktop software to the web and proving that the new version still gives the same results as the old one.
 
-## What I work on
+## Start here: D300 parity
 
-I help migrate a large public-administration platform — the systems Romanian local councils use for tax administration, document registry and agricultural records — from legacy VB.NET desktop modules to Vue 3 and .NET.
+**[d300-parity](https://github.com/Ciokapick/d300-parity)** · [live demo](https://ciokapick.github.io/d300-parity/) · *TypeScript, Vue 3, Pinia, Vitest*
 
-The screens are the easy half. The hard half is proving the migration does not quietly lose behaviour, so I built the tooling for it:
+Romania's VAT return is a PDF with its rules written inside it as scripts. I rebuilt it as a web form and ran the original code next to mine, unchanged, as the reference.
 
-- a converter that extracted **1,187 Crystal Report definitions** out of the legacy format into JSON
-- a golden-file harness that runs legacy and rewritten output side by side, per module
-- a dead-code sweep that found **73 of 435 reports had no caller** anywhere in the VB source, and took them out of scope
-- a verification registry wired into pre-commit hooks, so a module cannot be marked done without evidence behind it
+- **418 of 418** test cases give identical results: messages, field values and the XML, byte for byte
+- **19 defects** found and documented in the original form
+- the parity report is regenerated with one command
 
-Alongside the tooling I build the Vue modules themselves — agricultural register, e-library, tax administration — and the desktop shell that hosts the registry client (C#/.NET 8, WinForms + WebView2, Inno Setup installer).
+It uses only public documents and invented data.
 
-On a separate GDPR compliance platform I built the risk assessment decision flow, the processing-activities register, the incidents module, and the bilingual layer covering all 82 routes.
+## Day job
 
-These are systems where role-based permissions, audit trails and uptime are requirements rather than features.
+I work on software for Romanian public administration, helping to migrate a VB.NET WinForms system to Vue 3 and ASP.NET Core. I build web modules, and the tests and tooling that compare legacy and rewritten behaviour. Permissions, audit trails and uptime are requirements there. That code is private, which is why D300 parity exists.
 
-## Selected work
+## Other projects
 
-Independent projects, built end to end — design, front end, and where relevant the backend.
-
-- **[Car Zone](https://car-zone-five.vercel.app/)** — automotive marketplace: filterable inventory, vehicle detail pages, financing calculator, enquiry flows. *HTML/SCSS/JS · [case study](https://www.lumax.agency/work/car-zone) · [source](https://github.com/Ciokapick/car-zone-portfolio)*
-- **[Glam Essence](https://glam-essence.netlify.app/)** — editorial storefront with a full shopping flow and a transactional SQLite commerce backend. *React, TypeScript, Node · [case study](https://www.lumax.agency/work/glam-essence) · [source](https://github.com/Ciokapick/glam-essence)*
-- **[AutoCar X](https://autocarx.netlify.app/)** — automotive service site with a cost estimator and workshop lead management. *React, TypeScript, Node · [case study](https://www.lumax.agency/work/autocarx) · [source](https://github.com/Ciokapick/autocarx)*
-- **[APEX Detailing](https://apex-detailing-six.vercel.app/)** — detailing and ceramic coating landing page, editorial art direction on reusable UI primitives. *Next.js, TypeScript, Tailwind · [source](https://github.com/Ciokapick/apex-detailing)*
-
-## Also
-
-A medical practice management platform (React, NestJS, Prisma, PostgreSQL) — privacy-by-design, built with a practising doctor. Currently on hold while she is abroad.
-
-Automotive is a niche I know from both sides: I build the sites, and I know what a timing chain costs.
+- **[GarageBoard](https://ciokapick.github.io/garage-board/)**: workshop operations dashboard. *Vue 3, TypeScript, Pinia · [source](https://github.com/Ciokapick/garage-board)*
+- **[Glam Essence](https://glam-essence.netlify.app/)**: storefront with a full shopping flow and a transactional backend. *React, TypeScript, Node, SQLite · [source](https://github.com/Ciokapick/glam-essence)*
+- **[AutoCar X](https://autocarx.netlify.app/)**: service site with a cost estimator and lead management. *React, TypeScript, Node, SQLite · [source](https://github.com/Ciokapick/autocarx)*
 
 ## Stack
 
-`Vue 3` `React` `Next.js` `TypeScript` `Node / NestJS` `C# / .NET 8` `SQL Server` `PostgreSQL` `SQLite` `Prisma` `Pinia` `Tailwind` `SignalR` `Docker`
+`C# / ASP.NET Core` `SQL Server` `Vue 3` `TypeScript` `React` `Node` `PostgreSQL` `Docker`
 
 ## Contact
 
-[lumax.agency](https://lumax.agency) · contact@lumax.agency
+contact@lumax.agency
+
+I also build websites for small businesses as [Lumax](https://lumax.agency).
