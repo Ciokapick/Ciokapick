@@ -12,7 +12,11 @@ Romania's VAT return is a PDF with its rules written inside it as scripts. I reb
 - **19 defects** found and documented in the original form
 - the parity report is regenerated with one command
 
-It uses only public documents and invented data.
+**[d300-parity-dotnet](https://github.com/Ciokapick/d300-parity-dotnet)** · *C#, .NET 10, ASP.NET Core, xUnit*
+
+The same rules in C#, behind an API, tested against the same 418 cases.
+
+Both use only public documents and invented data.
 
 ## Day job
 
